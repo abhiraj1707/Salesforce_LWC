@@ -1,0 +1,12 @@
+<template>
+
+    <h1>Parent Component</h1>
+
+
+    <lightning-button variant="brand" label="Show/hide" title="Primary action" onclick={handleClick} class="slds-m-around_small"></lightning-button>
+
+    <template if:true={isvisible}>
+        <c-life-cycle-child-component></c-life-cycle-child-component>
+    </template>
+
+</template>

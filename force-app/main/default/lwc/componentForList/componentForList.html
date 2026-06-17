@@ -1,0 +1,23 @@
+<template>
+
+    <div class="slds-grid slds-wrap">
+
+        <template for:each={listOfrecords} for:item="record">
+
+            <div key={record} class="slds-col slds-size_4-of-12 slds-p-around_small">
+
+                <lightning-card title={record}>
+
+                    <p class="slds-p-horizontal_small">
+                        Card Body (Custom Component)
+                    </p>
+
+                </lightning-card>
+
+            </div>
+
+        </template>
+
+    </div>
+
+</template>

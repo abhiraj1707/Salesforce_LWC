@@ -1,0 +1,30 @@
+<template>
+
+    <lightning-button
+        variant="brand"
+        label="Show/Hide"
+        onclick={handleClick}>
+    </lightning-button>
+
+    <template if:true={isVisible}>
+
+        <lightning-card title="Component">
+
+            <lightning-button
+                label="New"
+                slot="actions">
+            </lightning-button>
+
+            <div class="slds-p-around_medium">
+                Component Body
+            </div>
+
+            <p slot="footer">
+                Card Footer
+            </p>
+
+        </lightning-card>
+
+    </template>
+
+</template>
