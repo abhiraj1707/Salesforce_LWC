@@ -10,4 +10,11 @@ export default class ChildComponent extends LightningElement {
         this.childProperty2 = '';
     }
 
+    sendToParent(){
+        console.log('Parent Method got called');
+
+        const inputValue = this.template.querySelector('lightning-input').value;
+        let evt = new CustomEvent('send', {detail: inputValue});
+        this.dispatchEvent(evt);
+    }
 }

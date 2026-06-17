@@ -2,8 +2,15 @@
     
     <lightning-input value=""></lightning-input>
     <lightning-button label="Set value" onclick={setValue}></lightning-button>
-    <c-child-component child-property1="hello World"></c-child-component>
 
+    <div>
+    <c-child-component child-property1="hello World" onsend={storeMessage}></c-child-component>
+    </div>
+    
     <lightning-button label="Call Child Method" onclick={emptyChildProperty}></lightning-button>
+
+    <lightning-card title="Latest Message from Child Component">
+        <p class="slds-p-left_small">{childMessage}</p>
+    </lightning-card>
 
 </template>
